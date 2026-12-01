@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferry Backup</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; padding: 48px 20px; max-width: 42rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { opacity: .65; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2.2rem; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .6; }
+</style>
+</head>
+<body>
+  <h1>Ferry Backup</h1>
+  <p class="sub">A personal backup utility.</p>
+
+  <h2>What it is</h2>
+  <p>
+    Ferry is a small personal utility that copies selected folders, and the
+    owner's own Google Drive, to a local network storage device on a home
+    network. It runs on one person's computer and is not distributed.
+  </p>
+
+  <h2>Google Drive access</h2>
+  <p>
+    Ferry uses <a href="https://rclone.org/">rclone</a> with a private Google
+    OAuth client to read the owner's own Google Drive so the files can be
+    copied to local storage. Access is granted by the account owner and can be
+    withdrawn at any time from the Google Account security settings.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>Personal project. Not affiliated with Google or rclone.</footer>
+</body>
+</html>
